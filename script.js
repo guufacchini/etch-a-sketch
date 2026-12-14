@@ -14,3 +14,11 @@ function criarGrade(tamanho) {
   }
 }
 criarGrade(16);
+
+const botao = document.querySelector("#nova-grade");
+botao.addEventListener("click", () => {
+  const tamanho = Number(prompt("Quantos quadrados por lado? (máximo 100)"));
+  
+  container.textContent = "";
+  criarGrade(tamanho);
+});
