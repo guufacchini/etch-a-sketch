@@ -18,6 +18,10 @@ criarGrade(16);
 const botao = document.querySelector("#nova-grade");
 botao.addEventListener("click", () => {
   const tamanho = Number(prompt("Quantos quadrados por lado? (máximo 100)"));
+  if(tamanho > 100 || tamanho < 0 || isNaN(tamanho)){
+    alert("Digite um numero de 1 a 100!");
+    return;
+  }
   
   container.textContent = "";
   criarGrade(tamanho);
